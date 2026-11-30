@@ -8,6 +8,7 @@ The experiment was performed on a workstation equipped with dual NVIDIA RTX 3090
 1.  Dataset preparation
 
       Download the preprocessed GazeCapture dataset using [this link](https://pan.baidu.com/s/1OUHRS_ZGWZ8J-YXIrasRIA?pwd=gaze).
+      If the Baidu Netdisk link is unavailable, you can obtain the raw GazeCapture images from the official [Eye Tracking for Everyone](https://arxiv.org/abs/1606.05814) release and use our **metadata-only** archive (`1,062,489` train frames / `141,421` test frames, no face images included) at [`GazeEstimation/metadata/`](GazeEstimation/metadata/README.md).
     As per the IRB approved by the research ethics community governing the present study, the authors are not allowed to share any of the face images contained in the ZJUGaze dataset.
     
     Once downloaded, move to the dataset directory and unzip the dataset:
